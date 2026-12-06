@@ -172,10 +172,6 @@ echo 'include "~/.local/share/nano-highlight/files/_extras/*.nanorc"' >> ~/.nano
   - 2024-2024
   - `sacalon`
 
-- [kabirdkng/pact-nano-syntax](https://github.com/kabirdkng/pact-nano-syntax)
-  - 2024-2024
-  - `pact`
-
 - [jxpx666/blackbox-syntax-highlight](https://github.com/jxpx666/blackbox-syntax-highlight)
   - 2024-2024
   - `blackboxmenu,blackboxmenu-copiar2,blackboxrc,blackboxrc-copiar2,blackboxrcfile,blackboxsessionmenufile,desktop,dot,dotenv,email,keymap,man,mutt,x11basic,xresources`
