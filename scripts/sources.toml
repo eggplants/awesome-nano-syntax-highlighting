@@ -105,6 +105,7 @@ files = [
   "systemd.nanorc",
   "toml.nanorc",
   "ts.nanorc",
+  "tsx.nanorc",
   "verilog.nanorc",
   "vhdl.nanorc",
   "xresources.nanorc",
@@ -195,9 +196,11 @@ repo = "github:pazmivaniye/nanorc"
 files = [
   "cabal.nanorc",
   "erlang.nanorc",
+  "llvm.nanorc",
   "matlab.nanorc",
 ]
 extras = [
+  "idris2.nanorc",
   "metal.nanorc",
   "nasm.nanorc",
   "paz.nanorc",
@@ -236,7 +239,9 @@ files = [
   "examples/groovy.nanorc",
   "examples/jinja2.nanorc",
 ]
+extras = ["examples/prminxml.nanorc"]
 ignore = [
+  "clib/nanorcs/*",
   "examples/arm.nanorc",
   "examples/bash.nanorc",
   "examples/bbcbasic.nanorc",
