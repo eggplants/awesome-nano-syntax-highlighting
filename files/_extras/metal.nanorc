@@ -1,4 +1,4 @@
-# Source: https://github.com/pazmivaniye/nanorc/blob/ff8e37d2e833e1adce0edd690f57783dca97f8b0/metal.nanorc
+# Source: https://github.com/pazmivaniye/nanorc/blob/6ab86b92a0326f0fb4f99b81a96ed8833434d92b/metal.nanorc
 # License: MIT
 
 syntax "metal" "\.metal$"

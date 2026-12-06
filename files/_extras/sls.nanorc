@@ -1,4 +1,4 @@
-# Source: https://github.com/galenguyer/nano-syntax-highlighting/blob/6f7cb16bf238fa5c55995377ec9d1d3fa9b9515f/sls.nanorc
+# Source: https://github.com/galenguyer/nano-syntax-highlighting/blob/53dbe706b2d9c9d826c2e4f7c8766a1a3d90a4ec/sls.nanorc
 # License: GPL-3.0-or-later
 
 ## SaltStack files (*.sls)

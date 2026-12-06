@@ -1,4 +1,4 @@
-# Source: https://github.com/gerph/nano-colour/blob/5439fcc133f9b34ca3ad785717ab6aefcf216ca1/examples/groovy.nanorc
+# Source: https://github.com/gerph/nano-colour/blob/bf9ae16fc44b7f8036f0824441be05770b9261f9/examples/groovy.nanorc
 # License: MIT
 
 syntax "groovy" "(\.(groovy|gradle|jenkinsfile))|(^|/)Jenkinsfile$"

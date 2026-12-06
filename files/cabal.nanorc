@@ -1,4 +1,4 @@
-# Source: https://github.com/pazmivaniye/nanorc/blob/ff8e37d2e833e1adce0edd690f57783dca97f8b0/cabal.nanorc
+# Source: https://github.com/pazmivaniye/nanorc/blob/6ab86b92a0326f0fb4f99b81a96ed8833434d92b/cabal.nanorc
 # License: MIT
 
 syntax "cabal" "\.cabal$"
@@ -6,12 +6,15 @@ header "^cabal-version:"
 comment "--"
 
 # Conditionals.
-color bold,lightwhite "^\s*((el)?if\s|else)$"
-color bold,lightwhite "\b(False|True)\b"
+color bold,lightwhite "^\s*((el)?if\s|else$)"
+icolor bold,lightwhite "\b(false|true)\b"
+color bold,lightwhite "\b(arch|os|impl|flag)\("
+color normal,normal "\("
 
 # Headings.
 icolor bold,lightwhite "^(common|benchmark|executable|flag)\b"
-icolor bold,lightwhite "^((foreign-)?library|test-suite)\b"
+icolor bold,lightwhite "^((foreign-)?library|source-repository(-package)?)\b"
+icolor bold,lightwhite "^test-suite\b"
 icolor bold,lightwhite "^\s*[a-z_][a-z_0-9-]+:(\s|$)"
 
 color black,white "[^ -~]"
