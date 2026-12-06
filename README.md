@@ -36,7 +36,7 @@ echo 'include "~/.local/share/nano-highlight/files/_extras/*.nanorc"' >> ~/.nano
 
 - [galenguyer/nano-syntax-highlighting](https://github.com/galenguyer/nano-syntax-highlighting) (actively maintained fork of scopatz/nanorc)
   - 2022-2026
-  - `Brewfile,Dockerfile,Rnw,apacheconf,arduino,asciidoc,asm,awk,batch,beancount,brainfuck,c,clojure,cmake,coffeescript,colortest,conf,conky,creole,csh,csharp,css,csv,cython,d,dot,dotenv,elixir,email,erb,etc-hosts,expect,fish,fortran,fsharp,gemini,genie,gentoo,git,gitcommit,glsl,go,godot,gophermap,gradle,groff,haml,haskell,hcl,html,html.j2,i3,ical,ini,inputrc,jade,java,jrnl,js,json,jsonc,jsx,julia,keymap,kickstart,kotlin,ledger,lisp,lua,m3u,makefile,man,markdown,moonscript,mpdconf,mutt,nanorc,nginx,nmap,ocaml,octave,patch,peg,perl,perl6,php,pkg-config,pkgbuild,po,pov,powershell,privoxy,prolog,properties,pug,puppet,python,reST,rego,rpmspec,ruby,rust,scala,sed,seed7,sh,sieve,sls,solidity,sparql,sql,subrip,svn,swift,systemd,tcl,tex,toml,ts,twig,v,vala,verilog,vhdl,vi,x11basic,xml,xresources,yaml,yum,zeek,zig,zsh,zshrc`
+  - `Brewfile,Dockerfile,Rnw,apacheconf,arduino,asciidoc,asm,awk,batch,beancount,brainfuck,c,clojure,cmake,coffeescript,colortest,conf,conky,creole,csh,csharp,css,csv,cython,d,dot,dotenv,elixir,email,erb,etc-hosts,expect,fish,fortran,fsharp,gemini,genie,gentoo,git,gitcommit,glsl,go,godot,gophermap,gradle,groff,haml,haskell,hcl,html,html.j2,i3,ical,ini,inputrc,jade,java,jrnl,js,json,jsonc,jsx,julia,keymap,kickstart,kotlin,ledger,lisp,lua,m3u,makefile,man,markdown,moonscript,mpdconf,mutt,nanorc,nginx,nmap,ocaml,octave,patch,peg,perl,perl6,php,pkg-config,pkgbuild,po,pov,powershell,privoxy,prolog,properties,pug,puppet,python,reST,rego,rpmspec,ruby,rust,scala,sed,seed7,sh,sieve,sls,solidity,sparql,sql,subrip,svn,swift,systemd,tcl,tex,toml,ts,tsx,twig,v,vala,verilog,vhdl,vi,x11basic,xml,xresources,yaml,yum,zeek,zig,zsh,zshrc`
 
 - [scopatz/nanorc](https://github.com/scopatz/nanorc) (unmaintained; see galenguyer/nano-syntax-highlighting)
   - 2010-2020
@@ -52,11 +52,11 @@ echo 'include "~/.local/share/nano-highlight/files/_extras/*.nanorc"' >> ~/.nano
 
 - [gerph/nano-colour](https://github.com/gerph/nano-colour)
   - 2026-2026
-  - `arm,bash,bbcbasic,c-file,cmhg,codeowners,default,fish,fortran,git-commit,git-rebase,git-tag,go,graphviz,groovy,html,jfpatch,jinja2,js,json,lua,makefile,markdown,nanorc,obey,pascal,perl,php,python,terraform,xml,yaml`
+  - `arm,bash,bbcbasic,c-file,cmhg,codeowners,default,fish,fortran,git-commit,git-rebase,git-tag,go,graphviz,groovy,html,jfpatch,jinja2,js,json,lua,makefile,markdown,nanorc,obey,pascal,perl,php,prminxml,python,terraform,xml,yaml`
 
 - [pazmivaniye/nanorc](https://github.com/pazmivaniye/nanorc)
   - 2024-2026
-  - `bash,c,cabal,cython,default,erlang,f90,glsl,haskell,html,ini,json,julia,makefile,matlab,metal,nanorc,nasm,objc,paz,pbm,php,powershell,python,rust,tcl,tex,toml,yaml`
+  - `bash,c,cabal,cython,default,erlang,f90,glsl,haskell,html,idris2,ini,json,julia,llvm,makefile,matlab,metal,nanorc,nasm,objc,paz,pbm,php,powershell,python,rust,tcl,tex,toml,yaml`
 
 - [hroskes/nanorc](https://github.com/hroskes/nanorc)
   - 2014-2023
