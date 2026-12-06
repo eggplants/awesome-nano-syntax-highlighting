@@ -647,10 +647,6 @@ repo = "github:procedium/sacalon-nanorc"
 extras = ["sacalon.nanorc"]
 
 [[source]]
-repo = "github:kabirdkng/pact-nano-syntax"
-extras = ["pact.nanorc"]
-
-[[source]]
 repo = "github:danburk10/inform6.nanorc"
 extras = ["inform6.nanorc"]
 
