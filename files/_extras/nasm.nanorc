@@ -1,4 +1,4 @@
-# Source: https://github.com/pazmivaniye/nanorc/blob/6ab86b92a0326f0fb4f99b81a96ed8833434d92b/nasm.nanorc
+# Source: https://github.com/pazmivaniye/nanorc/blob/b00090dd5288c1c061ba286456d1198135911ceb/nasm.nanorc
 # License: MIT
 
 syntax "nasm" "\.s$"
